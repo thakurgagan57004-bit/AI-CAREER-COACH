@@ -12,3 +12,4 @@ __pycache__/
 #User Uploads & Index
 uploads/
 faiss_index/
+vector_index
